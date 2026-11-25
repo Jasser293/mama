@@ -1,8 +1,10 @@
 #EXTM3U url-tvg="http://epg.cdntv.online/full.xml.gz"
 #EXTINF:0 tvg-id="14" tvg-logo="http://epg.cdntv.online/img/14.png" ,Домашний
-http://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8
+http://vipl.one/hls/28u6ktvdax/14.m3u8
 #EXTINF:0 tvg-id="2077" tvg-logo="http://epg.cdntv.online/img/2077.png" ,Домашний HD
 http://vipl.one/hls/28u6ktvdax/2077.m3u8
+#EXTINF:0 tvg-id="22" tvg-logo="http://epg.cdntv.online/img/22.png" ,Домашний (+4)
+http://vipl.one/hls/28u6ktvdax/22.m3u8
 #EXTINF:-1 ,Смотрим Любовь
 http://stream.smotrim.ru/hls3/fasttv01/playlist_2.m3u8
 #EXTINF:-1 ,Честный Детектив
