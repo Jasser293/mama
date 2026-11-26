@@ -11,8 +11,8 @@ http://stream.smotrim.ru/hls3/fasttv01/playlist_1.m3u8
 http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
 #EXTINF:0 tvg-id="1095" tvg-logo="http://epg.cdntv.online/img/1095.png" ,Мосфильм
 http://vipl.one/low/28u6ktvdax/1095.mpeg
-#EXTINF:0 tvg-id="1590" tvg-logo="http://epg.cdntv.online/img/1590.png" ,Советская киноклассика
-http://vipl.one/low/28u6ktvdax/1590.mpeg
+#EXTINF:0 tvg-id="1590" tvg-logo="http://epg.cdntv.online/img/1590.png" ,Любимое
+http://vipl.one/low/28u6ktvdax/1149.mpeg
 #EXTINF:0 tvg-id="476" tvg-logo="http://epg.cdntv.online/img/476.png" ,ТНТ4
 http://vipl.one/low/28u6ktvdax/476.mpeg
 #EXTINF:0 tvg-id="390" tvg-logo="http://epg.cdntv.online/img/390.png" ,ТНТ HD
