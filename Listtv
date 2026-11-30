@@ -13,6 +13,10 @@ http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5
 http://vipl.one/low/28u6ktvdax/1095.mpeg
 #EXTINF:0 tvg-id="1590" tvg-logo="http://epg.cdntv.online/img/1590.png" ,Любимое
 http://vipl.one/low/28u6ktvdax/1149.mpeg
+#EXTINF:0 tvg-id="770" tvg-logo="http://epg.cdntv.online/img/770.png" ,Беларусь 1
+http://vipl.one/low/28u6ktvdax/770.mpeg
+#EXTINF:0 tvg-id="997" tvg-logo="http://epg.cdntv.online/img/997.png" ,Беларусь 1 HD
+http://vipl.one/low/28u6ktvdax/997.mpeg
 #EXTINF:0 tvg-id="476" tvg-logo="http://epg.cdntv.online/img/476.png" ,ТНТ4
 http://vipl.one/low/28u6ktvdax/476.mpeg
 #EXTINF:0 tvg-id="390" tvg-logo="http://epg.cdntv.online/img/390.png" ,ТНТ HD
