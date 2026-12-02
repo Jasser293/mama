@@ -41,11 +41,11 @@ http://vipl.one/low/28u6ktvdax/15.mpeg
 http://live.ru-tv.site/8010/video.m3u8?token=anGqVt6jyHceCkPv
 #EXTINF:0 tvg-id="416" tvg-logo="http://epg.cdntv.online/img/416.png" ,Русский роман HD
 http://vipl.one/low/28u6ktvdax/416.mpeg
-#EXTINF:0 tvg-id="138" tvg-logo="http://epg.cdntv.online/img/138.png" ,Русский иллюзион
+#EXTINF:0 tvg-logo="http://epg.cdntv.online/img/138.png" ,Русский иллюзион
 http://live.ru-tv.site/8132/video.m3u8?token=anGqVt6jyHceCkPv
 #EXTINF:0 tvg-id="138" tvg-logo="http://epg.cdntv.online/img/138.png" ,Русский иллюзион
 http://vipl.one/low/28u6ktvdax/138.mpeg
-#EXTINF:0 tvg-id="135" tvg-logo="http://epg.cdntv.online/img/135.png" ,Русский Бестселлер
+#EXTINF:0 tvg-logo="http://epg.cdntv.online/img/135.png" ,Русский Бестселлер
 http://live.ru-tv.site/8162/video.m3u8?token=anGqVt6jyHceCkPv
 #EXTINF:0 tvg-id="135" tvg-logo="http://epg.cdntv.online/img/135.png" ,Русский Бестселлер
 http://vipl.one/low/28u6ktvdax/135.mpeg
