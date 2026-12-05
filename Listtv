@@ -5,6 +5,8 @@ http://live.ru-tv.site/8062/video.m3u8?token=anGqVt6jyHceCkPv
 http://vipl.one/low/28u6ktvdax/14.mpeg
 #EXTINF:0 tvg-id="22" tvg-logo="http://epg.cdntv.online/img/22.png" ,Домашний (+4)
 http://vipl.one/low/28u6ktvdax/22.mpeg
+#EXTINF:0 tvg-id="559" tvg-logo="http://epg.cdntv.online/img/559.png" ,Домашний (+7)
+http://vipl.one/low/28u6ktvdax/559.mpeg
 #EXTINF:-1 ,Смотрим Любовь
 http://stream.smotrim.ru/hls2/fasttv01/playlist_1.m3u8
 #EXTINF:-1 ,Честный Детектив
